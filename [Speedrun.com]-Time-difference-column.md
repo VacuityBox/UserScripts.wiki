@@ -2,7 +2,7 @@ Add time difference column on speedrun.com.
 
 ## Preview
 
-![](https://raw.githubusercontent.com/VacuityBox/UserScripts/main/images/speedrun-diff-column-preview.webm)
+[![](https://raw.githubusercontent.com/VacuityBox/UserScripts/main/images/speedrun-diff-column-preview.png)](https://raw.githubusercontent.com/VacuityBox/UserScripts/main/images/speedrun-diff-column-preview.webm)
 
 ## Changelog
 
